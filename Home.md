@@ -1,3 +1,4 @@
 Welcome to the **oasdb** wiki!
 
-The idea of the project OpenArcheryScoreDatabase (oasdb) to describe a sql-database to save the information around a archery competition.
+The aim of the project OpenArcheryScoreDatabase (oasdb) to describe a sql-database to save information around a archery competition.
+The idea behind is to create a free and well documented platform which programmers can use.
